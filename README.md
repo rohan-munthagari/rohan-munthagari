@@ -1,16 +1,75 @@
-## Hi there 👋
+# Hi, I'm Rohan 👋
 
-<!--
-**rohan-munthagari/rohan-munthagari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔐 Cybersecurity Enthusiast | SOC Analyst Aspirant
 
-Here are some ideas to get you started:
+I am passionate about Cybersecurity, Threat Detection, Vulnerability Assessment, and Incident Response.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently building my skills in SOC operations, SIEM monitoring, network security, and penetration testing.
+
+---
+
+## 🛡️ Skills & Technologies
+
+### Security Tools
+- Splunk
+- Wazuh
+- Wireshark
+- Nmap
+- Burp Suite
+- Nessus / OpenVAS
+
+### Security Concepts
+- SOC Operations
+- Log Analysis
+- Incident Response
+- Vulnerability Assessment
+- Threat Intelligence
+- Network Security
+
+### Networking
+- TCP/IP
+- DNS
+- HTTP/HTTPS
+- Firewalls
+- VPN
+
+---
+
+## 🚀 Cybersecurity Projects
+
+### 🔹 SOC Home Lab
+- Built a security monitoring environment
+- Analyzed logs and security alerts
+- Investigated suspicious activities
+
+### 🔹 Vulnerability Assessment Project
+- Performed vulnerability scanning
+- Documented security findings
+- Suggested remediation steps
+
+### 🔹 Network Traffic Analysis
+- Captured and analyzed network packets using Wireshark
+- Identified suspicious traffic patterns
+
+---
+
+## 📚 Currently Learning
+
+- SIEM Monitoring
+- Threat Detection
+- Digital Forensics
+- Penetration Testing
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rohan-munthagari&show_icons=true)
+
+---
+
+## 🤝 Connect With Me
+
+LinkedIn: https://www.linkedin.com/in/munthagari-rohan-222a553a8/
+
+Email: munthagarirohan@gmail.com
